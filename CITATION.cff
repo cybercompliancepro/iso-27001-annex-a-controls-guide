@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+title: "ISO 27001 Annex A Controls Explained: 93 Controls in Four Themes (2022)"
+type: generic
+authors: [{name: "Cyber Compliance Pro Australia"}]
+date-released: 2026-11-26
+doi: 10.5281/zenodo.24563854
+url: "https://cybercompliancepro.com/blog/iso-27001-controls-annex-a/"
+repository-code: "https://github.com/cybercompliancepro/iso-27001-annex-a-controls-guide"
+abstract: "Annex A of ISO/IEC 27001:2022 lists 93 information security controls in four themes: Organisational (37), People (8), Physical (14) and Technological (34). You choose controls from your risk assessment and record each decision in your Statement of Applicability."
+keywords: [ISO 27001, Annex A, ISO 27001 controls, Statement of Applicability, information security, Australia]
+license: CC-BY-4.0
